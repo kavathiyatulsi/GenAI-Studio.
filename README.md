@@ -123,3 +123,6 @@ All routes use `/api`:
 Requests are validated and provider failures are returned as API errors. The
 development API has no authentication; do not expose it directly to the public
 internet.
+
+## Author
+TULSI KAVATHIYA
