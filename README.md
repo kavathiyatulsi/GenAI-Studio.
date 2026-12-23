@@ -4,6 +4,12 @@ GenAI Studio is a hands-on honors-level workbench for exploring text generation,
 prompt design, document-aware Q&A, retrieval-augmented generation, evaluation,
 responsible AI signals, and experiment journaling.
 
+<img width="1668" height="862" alt="Screenshot 2026-12-23 at 4 17 46 PM" src="https://github.com/user-attachments/assets/81d29f96-6a3b-420f-8ccc-56ad8c0fbffb" />
+
+<img width="1655" height="869" alt="Screenshot 2026-12-23 at 4 19 43 PM" src="https://github.com/user-attachments/assets/6476293c-838e-47d4-8058-1e5ec2a3b56d" />
+
+<img width="1682" height="800" alt="Screenshot 2026-12-23 at 4 20 28 PM" src="https://github.com/user-attachments/assets/7c4fac58-6ed7-427f-8fa6-c56b951cb108" />
+
 ## Requirements
 
 - Java 17
